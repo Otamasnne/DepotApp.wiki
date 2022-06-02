@@ -26,6 +26,7 @@ Martin
  - ¿Que hice? - analice el dominio. Investigue sobre workflow en git, busque referencias
  - ¿que voy a hacer los próximos días? - trabajar sobre la issue #1
  - ¿Algo me impide lograr el objetivo del sprint? - nada
+
 Santi
  - ¿Que hice? - practique con pet clinic, investigue sobre el dominio
  - ¿que voy a hacer los próximos días? - trabajar sobre la issue #2
