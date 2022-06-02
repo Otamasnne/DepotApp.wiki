@@ -21,11 +21,11 @@ Nacho
 * ¿Que hice? - prepare el entorno de trabajo y empecé a dibujar diagrama de clases
  - ¿que voy a hacer los próximos días? - trabajar sobre la issue #3 
  - ¿Algo me impide lograr el objetivo del sprint? - nada
-- Martin
+Martin
  - ¿Que hice? - analice el dominio. Investigue sobre workflow en git, busque referencias
  - ¿que voy a hacer los próximos días? - trabajar sobre la issue #1
  - ¿Algo me impide lograr el objetivo del sprint? - nada
-- Santi
+Santi
  - ¿Que hice? - practique con pet clinic, investigue sobre el dominio
  - ¿que voy a hacer los próximos días? - trabajar sobre la issue #2
  - ¿Algo me impide lograr el objetivo del sprint? - nada
