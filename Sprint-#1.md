@@ -17,7 +17,7 @@ Scrums Diarios: Martes 18:30, Jueves 18:00. <br/>
 
 ### Jueves 02/06
 
-- Nacho 
+Nacho 
 * ¿Que hice? - prepare el entorno de trabajo y empecé a dibujar diagrama de clases
  - ¿que voy a hacer los próximos días? - trabajar sobre la issue #3 
  - ¿Algo me impide lograr el objetivo del sprint? - nada
