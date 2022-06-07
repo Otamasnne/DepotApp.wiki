@@ -18,7 +18,7 @@ Scrums Diarios: Martes 18:30, Jueves 18:00. <br/>
 ### Jueves 02/06
 
 Nacho 
-* ¿Que hice? - prepare el entorno de trabajo y empecé a dibujar diagrama de clases
+ - ¿Que hice? - prepare el entorno de trabajo y empecé a dibujar diagrama de clases
  - ¿que voy a hacer los próximos días? - trabajar sobre la issue #3 
  - ¿Algo me impide lograr el objetivo del sprint? - nada <br/>
 
@@ -33,5 +33,20 @@ Santi
  - ¿Algo me impide lograr el objetivo del sprint? - nada
  
 ### Martes 07/06
+
+Nacho 
+ - ¿Que hice? - Cree clases, atributos, y algunos de los metodos para la entidad client. Repositorio creado, anotaciones agregadas. Modificaciones al layout de la entidad.
+ - ¿Que voy a hacer los próximos días? - Terminar de definir bien todos los atributos (restricciones, anotaciones).  
+ - ¿Algo me impide lograr el objetivo del sprint? - Dificultades para lograr mostrar la entidad en la webapp.
+
+Martin
+ - ¿Que hice? - Genere las clases iniciales de la entidad Artículo, y el layout.
+ - ¿Que voy a hacer los próximos días? - Terminar de definir todas las clases, junto con sus metaanotaciones y metodos.
+ - ¿Algo me impide lograr el objetivo del sprint? - Dificultades para mostrar la entidad en la webapp.
+
+Santi
+ - ¿Que hice? - Nada hasta ahora.
+ - ¿Que voy a hacer los próximos días? - Comenzar a escribir las clases principales de la entidad Proveedor.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 ### Jueves 09/06
