@@ -50,3 +50,18 @@ Santi
  - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 ### Jueves 09/06
+
+Nacho
+ - ¿Que hice? - Definir meta-anotaciones de cliente, agregue modificar() y algunas anotaciones
+ - ¿Que voy a hacer los próximos días? - Modificar clase del modulo webapp, terminar la persistencia
+ - ¿Algo me impide lograr el objetivo del sprint? - Dificultades para mostrar la entidad
+
+Martin
+ - ¿Que hice? - Agregue la clase ArticuloS, realice modificaciones sobre la clase Articulo, modifique clase del modulo webapp, avance con Alta y Baja
+ - ¿Que voy a hacer los próximos días? - Terminar de establecer la persistencia, agregar el resto de las propiedades articulo, ajustar el layout
+ - ¿Algo me impide lograr el objetivo del sprint? - Problemas para persistir la entidad
+
+Santi
+ - ¿Que hice? - Cree paquete proveedor con sus clases
+ - ¿Que voy a hacer los próximos días? - Configurar archivo xml, poder creer un proveedor y persistirlo
+ - ¿Algo me impide lograr el objetivo del sprint? - Problemas para persistir la entidad
