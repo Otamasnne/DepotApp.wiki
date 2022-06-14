@@ -65,3 +65,18 @@ Santi
  - ¿Que hice? - Cree paquete proveedor con sus clases
  - ¿Que voy a hacer los próximos días? - Configurar archivo xml, poder creer un proveedor y persistirlo
  - ¿Algo me impide lograr el objetivo del sprint? - Problemas para persistir la entidad
+
+## Retrospectiva
+
+### Lo bueno:
+ - Comunicación y compañerismo.
+ - Aprendimos a utilizar efectivamente distintas herramientas de desarrollo.
+ - Buena resolución de problemas.
+ - Buen seguimiento en el repositorio. 
+
+### Lo que hay que mejorar: 
+ - Se dejaron algunas cuestiones para último momento.
+ - No se respetaron los tiempos del Sprint (últimos push a fines del último domingo).
+
+### Lo mejorado:
+ - No hay nada para señalar sobre esto (primer Sprint). 
