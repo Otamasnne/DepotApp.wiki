@@ -39,14 +39,14 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Termine de definir de forma general la clase abstracta Comprobante y sus metaanotaciones.
+ - ¿Qué voy a hacer durante los próximos días? - Desarrollar los comprobantes AjustePositivo y AjusteNegativo.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Elaboré diagramas de clase sobre la Issue 5 y comencé a realizar pruebas en el código con lo especificado en estos.
+ - ¿Qué voy a hacer durante los próximos días? - Tratar de implementar de manera mas concreta lo definido en los diagramas, además de investigar lo referido al problema del Schema (que todo quede en minúsculas).
+ - ¿Algo me impide lograr el objetivo del sprint? - No lograr utilizar los comandos de DataNucleus.
 
 ### Martes 21/06
 
@@ -56,7 +56,7 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
+ - ¿Qué hice? -  
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
