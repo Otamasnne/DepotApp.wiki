@@ -34,9 +34,9 @@ Santi
 ### Jueves 16/06
 
 Nacho 
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Junte todo de las Issue #1 , #2, #3. 
+ - ¿Qué voy a hacer durante los próximos días? - Agregar metaanotaciones, sumar mas retricciones a la hora de crear un cliente.
+ - ¿Algo me impide lograr el objetivo del sprint? - A la hora de levantar el webapp, no me ingresa el user "sven pass"
 
 Martin
  - ¿Qué hice? - Termine de definir de forma general la clase abstracta Comprobante y sus metaanotaciones.
