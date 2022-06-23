@@ -56,9 +56,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? -  
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? -  Ajustes sobre las metaanotaciones que componen los ajustes y creación de las clases de estos.
+ - ¿Qué voy a hacer durante los próximos días? - Evaluar la existencia de la clase abstracta Comprobante.
+ - ¿Algo me impide lograr el objetivo del sprint? - Dudas con la herencia.
 
 Santi
  - ¿Qué hice? - 
@@ -73,9 +73,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Eliminé la clase comprobante y proseguí con los ajustes como clases independientes.
+ - ¿Qué voy a hacer durante los próximos días? - Crear una clase Comprobantes que encapsule comportamiento para la creación de los comprobantes en general, con lógica para las distintas situaciones.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? - 
