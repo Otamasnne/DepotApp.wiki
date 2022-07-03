@@ -22,7 +22,7 @@ Nacho
  - ¿Algo me impide lograr el objetivo del Sprint? - Nada.
 
 Martin
- - ¿Qué hice? - Empece a definir la clase abstracta Comprobante necesaria para los ajustes y demas comprobantes.
+ - ¿Qué hice? - Empecé a definir la clase abstracta Comprobante necesaria para los ajustes y demas comprobantes.
  - ¿Qué voy a hacer durante los próximos días? - Terminar de establecer la extensión de Comprobante en los ajustes.
  - ¿Algo me impide lograr el objetivo del Sprint? - Necesidad de repasar temas asociados a mi Issue.
 
@@ -35,7 +35,7 @@ Santi
 
 Nacho 
  - ¿Qué hice? - Junte todo de las Issue #1 , #2, #3. 
- - ¿Qué voy a hacer durante los próximos días? - Agregar metaanotaciones, sumar mas retricciones a la hora de crear un cliente.
+ - ¿Qué voy a hacer durante los próximos días? - Agregar metaanotaciones, sumar mas restricciones a la hora de crear un cliente.
  - ¿Algo me impide lograr el objetivo del sprint? - A la hora de levantar el webapp, no me ingresa el user "sven pass"
 
 Martin
@@ -51,8 +51,8 @@ Santi
 ### Martes 21/06
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Aplicación de Android. 
+ - ¿Qué voy a hacer durante los próximos días? - Aplicación de Android. 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
@@ -61,15 +61,15 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Dudas con la herencia.
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Aplicación de Android. 
+ - ¿Qué voy a hacer durante los próximos días? - Aplicación de Android. 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 ### Jueves 23/06
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Aplicación de Android. 
+ - ¿Qué voy a hacer durante los próximos días? - Aplicación de Android. 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
@@ -78,14 +78,14 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Aplicación de Android. 
+ - ¿Qué voy a hacer durante los próximos días? - Aplicación de Android. 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 ## Retrospectiva
 
-### Lo bueno:
+### Lo bueno: Se avanzó sobre distintos aspectos de la lógica que se va a utilizar para muchos comportamientos deseados.
 
-### Lo que hay que mejorar: 
+### Lo que hay que mejorar: Se dieron problemas de comunicación causados por otras responsabilidades (fin de cuatrimestre). Reforzar la comunicación por fuera de los Sprints.
 
-### Lo mejorado:
+### Lo mejorado: Un mejor entendimiento del framework.
