@@ -9,7 +9,8 @@ Scrums Diarios: Martes 18:30, Jueves 18:00. <br/>
 
 - Terminar Issue #5, agregar entidad de Item de lista.
 - Aplicar Issue #3 a la rama develop correctamente.
-- Issue #6: Generar Pedidos.
+- configurar pom para usar comandos de datanucleus
+
 
 ## Dailies
 
