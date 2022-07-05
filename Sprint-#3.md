@@ -9,7 +9,7 @@ Scrums Diarios: Martes 18:30, Jueves 18:00. <br/>
 
 - Terminar Issue #5, agregar entidad de Item de lista.
 - Aplicar Issue #3 a la rama develop correctamente.
-- configurar pom para usar comandos de datanucleus
+- Configurar POM para usar comandos de Datanucleus.
 
 
 ## Dailies
@@ -51,19 +51,19 @@ Santi
 ### Martes 05/07
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Se finalizaron asuntos de la aplicación de Android.
+ - ¿Qué voy a hacer durante los próximos días? - Retocar el layout de Proveedor y Cliente, modificando además los nombres de las acciones.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? -
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Finalicé los retoques sobre el Issue #3 para meterlo en develop.
+ - ¿Qué voy a hacer durante los próximos días? - Investigar los problemas con Datanucleus.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada. 
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Se finalizaron asuntos de la aplicación de Android.
+ - ¿Qué voy a hacer durante los próximos días? - Avanzar sobre el Issue #5, con la lógica de la entidad Item.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 ### Jueves 07/07
 
