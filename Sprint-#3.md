@@ -69,14 +69,14 @@ Santi
 ### Jueves 07/07
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Investigué bastante sobre el layout, y solucioné problemas en mi IDE (causados por nueva instalación).
+ - ¿Qué voy a hacer durante los próximos días? - Intentar mejorar el layout de Proveedor y Cliente.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Martin
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Sin avances. 
+ - ¿Qué voy a hacer durante los próximos días? - Seguir con el tema de Datanucleus.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? - 
