@@ -44,9 +44,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? -
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - avance sobre issue 6. se crearon clases relacionadas a Pedido y mixin class con Articulo
+ - ¿Qué voy a hacer durante los próximos días? - solucionar consistencia en el schema de la base de datos para que este todo en minuscula 
+ - ¿Algo me impide lograr el objetivo del sprint? - usar las QClass
 
 ### Martes 19/07
 
@@ -61,9 +61,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - se modifico archivo aplication.properties para que el nombre de las tablas este todo en minuscula 
+ - ¿Qué voy a hacer durante los próximos días? - continuar trabajando sobre la ISSUE #6
+ - ¿Algo me impide lograr el objetivo del sprint? - Usar las Qclass
 
 ### Viernes 22/07
 
@@ -78,9 +78,10 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Santi
- - ¿Qué hice? - 
+ - ¿Qué hice? -  
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? - 
+
 
 ## Retrospectiva
 
