@@ -34,15 +34,15 @@ Santi
 ### Viernes 15/07
 
 Nacho 
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - Tuve problemas con Postgresql
+ - ¿Qué voy a hacer durante los próximos días? - Agregar acciones al layout cliente 
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - 
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? -
-
+Tuve problemas con Postgresql
 Santi
  - ¿Qué hice? - avance sobre issue 6. se crearon clases relacionadas a Pedido y mixin class con Articulo
  - ¿Qué voy a hacer durante los próximos días? - solucionar consistencia en el schema de la base de datos para que este todo en minuscula 
@@ -51,9 +51,9 @@ Santi
 ### Martes 19/07
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Solucione lo de Postgresql, me informe sobre las acciones y el agregado de schema 
+ - ¿Qué voy a hacer durante los próximos días? - Trabajar en la visualidad del webapp
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - 
