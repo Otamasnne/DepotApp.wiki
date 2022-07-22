@@ -39,10 +39,10 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
- - ¿Qué hice? - 
+ - ¿Qué hice? - Funcionalidad para deshabilitar artículo.
  - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
-Tuve problemas con Postgresql
+ - ¿Algo me impide lograr el objetivo del sprint? - 
+
 Santi
  - ¿Qué hice? - avance sobre issue 6. se crearon clases relacionadas a Pedido y mixin class con Articulo
  - ¿Qué voy a hacer durante los próximos días? - solucionar consistencia en el schema de la base de datos para que este todo en minuscula 
@@ -56,9 +56,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Funcionalidad para deshabilitar cliente.
+ - ¿Qué voy a hacer durante los próximos días? - Avanzar con la misma lógica para las entidades faltantes.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? - se modifico archivo aplication.properties para que el nombre de las tablas este todo en minuscula 
@@ -73,9 +73,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - Sin avances. 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Funcionalidad para deshabilitar proveedor.
+ - ¿Qué voy a hacer durante los próximos días? - Terminar de hacer visibles las acciones de habilitar/deshabilitar para todas las entidades afectadas.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? -  
