@@ -17,9 +17,9 @@ Scrums Diarios: Martes 18:30, Viernes 18:30. <br/>
 ### Martes 26/07
 
 Nacho 
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? - 
+ - ¿Qué hice? - Realice pruebas con el menubars acerca de clientes, intente crear un nuevo boton para despegar las acciones del mismo.
+ - ¿Qué voy a hacer durante los próximos días? - Ver si puedo mejorar el aspecto de las acciones con articulos y proveedores.
+ - ¿Algo me impide lograr el objetivo del Sprint? - falta de lectura en documentacion de menubars.
 
 Martin
  - ¿Qué hice? - 
