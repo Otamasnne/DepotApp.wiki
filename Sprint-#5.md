@@ -7,9 +7,9 @@ Scrums Diarios: Martes 18:30, Viernes 18:30. <br/>
 
 ## Milestones
 
-- Terminar #5.
-- Terminar #6.
-- Issue #8.
+- Avanzar con Issue #5.
+- Avanzar con Issue #6.
+- Iniciar Issue #8.
 
 
 ## Dailies
@@ -22,9 +22,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del Sprint? - falta de lectura en documentacion de menubars.
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? - 
+ - ¿Qué hice? - Sin avances
+ - ¿Qué voy a hacer durante los próximos días? - Establecer la cabecera de los kits.
+ - ¿Algo me impide lograr el objetivo del Sprint? - Nada.
 
 Santi
  - ¿Qué hice? - Avances sobre la relación Kit - 
@@ -39,9 +39,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? -
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Se creó la cabecera de los kits.
+ - ¿Qué voy a hacer durante los próximos días? - Establecer las bases del tipo de item que correspondería a los kits.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? - 
@@ -56,9 +56,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Se creó el KitItem.
+ - ¿Qué voy a hacer durante los próximos días? - Finalizar lógica de los items de kit y avanzar sobre su implementación.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? - 
@@ -73,9 +73,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Se estableció completamente la entidad ItemKit
+ - ¿Qué voy a hacer durante los próximos días? - Realizar la implementación de ItemKit, para poder agregar distintos items a cada kit.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? -  
