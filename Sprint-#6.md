@@ -7,9 +7,9 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 
 ## Milestones
 
-- 
-- 
-- 
+- Finalizar la lógica para agregar items y avanzar sobre los movimientos de stock generados en la entidad KitArticulo, referido al Issue #5.
+- Dejar funcionando la lógica de los ítems en los pedidos, referido al Issue #6.
+- Avanzar con Issue #8.
 
 
 ## Dailies
