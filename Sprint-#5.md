@@ -34,9 +34,9 @@ Santi
 ### Viernes 29/07
 
 Nacho 
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - Logro acomodar el navbar correctamente, visulizacion, etc
+ - ¿Qué voy a hacer durante los próximos días? - Realizare mejoras en el index
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Se creó la cabecera de los kits.
@@ -51,9 +51,9 @@ Santi
 ### Martes 02/07
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Mejore el index, y el login
+ - ¿Qué voy a hacer durante los próximos días? - trabajar sobre el homepage
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Se creó el KitItem.
@@ -68,9 +68,9 @@ Santi
 ### Viernes 05/07
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Logre ubicar botones de cliente,proveedor y articulos en el homepage
+ - ¿Qué voy a hacer durante los próximos días? - Mejorar la apariencia de los botones
+ - ¿Algo me impide lograr el objetivo del sprint? -  nada
 
 Martin
  - ¿Qué hice? - Se estableció completamente la entidad ItemKit
