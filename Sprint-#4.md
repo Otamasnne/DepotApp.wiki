@@ -68,9 +68,9 @@ Santi
 ### Viernes 22/07
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Logre localizar archivos html y css
+ - ¿Qué voy a hacer durante los próximos días? - Modificar para mejorar la visualidad del index
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Funcionalidad para deshabilitar proveedor.
