@@ -17,9 +17,9 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 ### Martes 09/08
 
 Nacho 
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? - 
+ - ¿Qué hice? - Sin avances
+ - ¿Qué voy a hacer durante los próximos días? - Mejorar la visualizacion de los botones
+ - ¿Algo me impide lograr el objetivo del Sprint? - nada
 
 Martin
  - ¿Qué hice? - Avances sobre la solución para los problemas causados por la implementación de los items sobre los kits.
