@@ -44,8 +44,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Sin avances. Resolvi problemas relacionados con linux  y maven
+ - ¿Qué voy a hacer durante los próximos días? - Terminar la implementacion de los pedidos y los items
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 ### Martes 16/08
