@@ -78,9 +78,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
- - ¿Qué hice? -  
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? -  Agregue una tabla de articulos a la pestaña de pedidos 
+ - ¿Qué voy a hacer durante los próximos días? - Continuar con la ISSUE #6
+ - ¿Algo me impide lograr el objetivo del sprint? - Problemas para implementar mixin class
 
 
 ## Retrospectiva
