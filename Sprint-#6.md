@@ -40,7 +40,7 @@ Nacho
 
 Martin
  - ¿Qué hice? - Se creó la cabecera de los kits.
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué voy a hacer durante los próximos días? - Avanzar con la creación de Items para los kits.
  - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
@@ -56,9 +56,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Se solucionaron los problemas presentes en la persistencia de los items para el Kit. Se crearon las acciones referidas a este comportamiento (agregar items, borrar items, los estados de preparación del Kit, etc.) Se establecieron los métodos de apoyo para todas estas acciones y para la visualización de los kits. Se agregó la lógica de estado habilitado/deshabilitado.
+ - ¿Qué voy a hacer durante los próximos días? - Revisar y realizar posibles ajustes sobre los métodos de apoyo y la visualización inicial de los kits (sin intervenir a grandes rasgos sobre el Issue #8).
+ - ¿Algo me impide lograr el objetivo del sprint? - Durante los días entre este daily y el anterior se presentaron inconvenientes con la persistencia de los items de los kits y las consultas asociadas a esto. Este inconveniente fue solucionado y se puede avanzar fácilmente sobre las tareas propuestas para el siguiente daily.
 
 Santi
  - ¿Qué hice? - 
