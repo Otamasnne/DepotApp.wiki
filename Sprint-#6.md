@@ -61,9 +61,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Durante los días entre este daily y el anterior se presentaron inconvenientes con la persistencia de los items de los kits y las consultas asociadas a esto. Este inconveniente fue solucionado y se puede avanzar fácilmente sobre las tareas propuestas para el siguiente daily.
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - implementacion de mixin class para los pedidos. 
+ - ¿Qué voy a hacer durante los próximos días? - resolver problema de compilacion
+ - ¿Algo me impide lograr el objetivo del sprint? - Problema de compilacion
 
 ### Viernes 19/08
 
@@ -78,8 +78,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Santi
- - ¿Qué hice? -  
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Solucione Se resolvio los problemas que surgieron en el daily anterior 
+ - ¿Qué voy a hacer durante los próximos días? - terminar la issue #6. Aplicar logica de estados, metodos para borrar items
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 
