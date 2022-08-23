@@ -23,9 +23,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del Sprint? -
 
 Martin
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? - 
+ - ¿Qué hice? - Sin avances.
+ - ¿Qué voy a hacer durante los próximos días? - Desarrollar la entidad de Ajuste Positivo nueva, permitiendo en esta agregar un listado de items, con todos los métodos de apoyo y estados que esto implica.
+ - ¿Algo me impide lograr el objetivo del Sprint? - Nada.
 
 Santi
  - ¿Qué hice? - 
