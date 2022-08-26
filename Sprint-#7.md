@@ -45,8 +45,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Investigue sobre Restful y como consumir web service desde la aplicacion de android. Tambien hice las primeras pruebas con una aplicacion.
+ - ¿Qué voy a hacer durante los próximos días? - Probar consumir los web services desde nuestra aplicacion de android y analizar si se tiene que hacer algun cambio a esta.
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 ### Martes 30/08
