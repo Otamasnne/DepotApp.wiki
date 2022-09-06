@@ -22,9 +22,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del Sprint? -
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? - 
+ - ¿Qué hice? - Sin avances.
+ - ¿Qué voy a hacer durante los próximos días? - Comenzar a avanzar sobre el cambio desde los streams a queries mas específicas.
+ - ¿Algo me impide lograr el objetivo del Sprint? - Nada.
 
 Santi
  - ¿Qué hice? - 
