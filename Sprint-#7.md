@@ -40,9 +40,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? -
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Establecí la implementación inicial de los ajustes positivos y negativos.
+ - ¿Qué voy a hacer durante los próximos días? - Evaluar unificar ambos ajustes, con una propiedad interna definiendo si la entidad es un ajuste positivo o uno negativo.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? - Investigue sobre Restful y como consumir web service desde la aplicacion de android. Tambien hice las primeras pruebas con una aplicacion.
@@ -57,9 +57,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? -
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Unifiqué los ajustes, modificando también el Issue asociado a esto.
+ - ¿Qué voy a hacer durante los próximos días? - Finalizar la implementación de los ajustes.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? - 
@@ -74,9 +74,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Finalicé la implementación de los ajustes. Se agregó toda la lógica necesaria para el manejo de los items presentes en cada ajuste, y se modificaron los métodos asociados al pase de estado para que el cambio de estado desde modificable al siguiente (internamente marcado como COMPLETADO) realicé los ajustes de stock necesarios.
+ - ¿Qué voy a hacer durante los próximos días? - Trabajar sobre el Issue #7.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
  - ¿Qué hice? -  
