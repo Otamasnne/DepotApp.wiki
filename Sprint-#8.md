@@ -27,7 +27,7 @@ Martin
  - ¿Algo me impide lograr el objetivo del Sprint? - Nada.
 
 Santi
- - ¿Qué hice? - 
+ - ¿Qué hice? - Agregue las dependencias necesarias para configurar Restful en los pom del proyecto
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del Sprint? - 
  
