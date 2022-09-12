@@ -18,9 +18,9 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 ### Martes 23/08
 
 Nacho 
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? -
+ - ¿Qué hice? - Como se consumen los webservices para la aplicacion movil
+ - ¿Qué voy a hacer durante los próximos días? - Leer mas acerca de REST API
+ - ¿Algo me impide lograr el objetivo del Sprint? - nada
 
 Martin
  - ¿Qué hice? - Sin avances.
@@ -35,7 +35,7 @@ Santi
 ### Viernes 26/08
 
 Nacho 
- - ¿Qué hice? - 
+ - ¿Qué hice? -
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? -
 
