@@ -34,9 +34,9 @@ Santi
 ### Viernes 12/08
 
 Nacho 
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - Avances sobre la lista de Articulos y Clientes en HomePage
+ - ¿Qué voy a hacer durante los próximos días? - Mejorar la ubicacion de la lista en el homepage
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Se creó la cabecera de los kits.
@@ -51,9 +51,9 @@ Santi
 ### Martes 16/08
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Leer sobre REST API
+ - ¿Qué voy a hacer durante los próximos días? - Ver como recibir web service para android
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Se solucionaron los problemas presentes en la persistencia de los items para el Kit. Se crearon las acciones referidas a este comportamiento (agregar items, borrar items, los estados de preparación del Kit, etc.) Se establecieron los métodos de apoyo para todas estas acciones y para la visualización de los kits. Se agregó la lógica de estado habilitado/deshabilitado.
@@ -68,9 +68,9 @@ Santi
 ### Viernes 19/08
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - sin avances
+ - ¿Qué voy a hacer durante los próximos días? - Seguir investigando sobre Rest Api
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - 
