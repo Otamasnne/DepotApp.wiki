@@ -78,8 +78,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Santi
- - ¿Qué hice? -  
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Layout y clases para el Login en la aplicacion de android. 
+ - ¿Qué voy a hacer durante los próximos días? - programar el layout del menu principal
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 
