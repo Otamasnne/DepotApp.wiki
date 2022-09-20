@@ -8,7 +8,7 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 ## Milestones
 
 - Realizar cambios relacionados a lo cubierto por Issue #12
-- 
+- Definir que reportes se van a realizar y crear los Issues apropiados
 
 ## Dailies
 
