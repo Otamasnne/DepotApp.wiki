@@ -20,9 +20,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del Sprint? -
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? -
+ - ¿Qué hice? - Sin avances
+ - ¿Qué voy a hacer durante los próximos días? - /
+ - ¿Algo me impide lograr el objetivo del Sprint? - /
 
 Santi
  - ¿Qué hice? - 
@@ -37,9 +37,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? -
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Sin avances
+ - ¿Qué voy a hacer durante los próximos días? - /
+ - ¿Algo me impide lograr el objetivo del sprint? - /
 
 Santi
  - ¿Qué hice? - 
@@ -54,9 +54,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Sin avances 
+ - ¿Qué voy a hacer durante los próximos días? - /
+ - ¿Algo me impide lograr el objetivo del sprint? - /
 
 Santi
  - ¿Qué hice? - 
@@ -71,9 +71,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Implementación de las ubicaciones.
+ - ¿Qué voy a hacer durante los próximos días? - Retocar tema ubicaciones y artículos para implementarlas correctamente.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
  - ¿Qué hice? - 
@@ -82,6 +82,8 @@ Santi
 
 
 ## Retrospectiva
+
+Este Sprint fue muy limitado debido a fechas de examenes y entregas de trabajos prácticos + temas laborales.
 
 ### Lo bueno:
 
