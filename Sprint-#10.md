@@ -1,8 +1,8 @@
 ## Cronograma del Sprint
 
-Planificación del Sprint: 17/10/2022. <br/>
-Inicio: 17/10/2022. <br/>
-Fin: 31/10/2022. <br/>
+Planificación del Sprint: 24/10/2022. <br/>
+Inicio: 24/10/2022. <br/>
+Fin: 06/11/2022. <br/>
 Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 
 ## Milestones
@@ -13,7 +13,7 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 
 ## Dailies
 
-### Martes 18/10
+### Martes 25/10
 
 Nacho 
  - ¿Qué hice? - Leer acerca de los reportes
@@ -30,7 +30,7 @@ Santi
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del Sprint? - 
  
-### Viernes 21/10
+### Viernes 28/10
 
 Nacho 
  - ¿Qué hice? - Instalar programa JasperReports y empezar a diseñar
@@ -47,7 +47,7 @@ Santi
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
-### Martes 25/10
+### Martes 01/11
 
 Nacho
  - ¿Qué hice? - Leer mas sobre Jasper
@@ -64,7 +64,7 @@ Santi
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? -
 
-### Viernes 28/10
+### Viernes 04/11
 
 Nacho
  - ¿Qué hice? - Guiarme con las tesis anterior sobre como utilizaron Jasper
