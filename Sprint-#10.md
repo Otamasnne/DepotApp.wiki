@@ -26,9 +26,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del Sprint? - Nada
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? - 
+ - ¿Qué hice? - Avanzar con app android
+ - ¿Qué voy a hacer durante los próximos días? - seguir con android
+ - ¿Algo me impide lograr el objetivo del Sprint? - problemas al organizar la estructura de la app y para manejar los tipos de datos recuperados 
  
 ### Viernes 28/10
 
@@ -43,8 +43,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Probe recuperar los datos y utilizar los headers correspondientes 
+ - ¿Qué voy a hacer durante los próximos días? - mostrar los detos en un recycler view
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 ### Martes 01/11
@@ -60,8 +60,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - sin avances
+ - ¿Qué voy a hacer durante los próximos días? - refactorizar cosas en app android
  - ¿Algo me impide lograr el objetivo del sprint? -
 
 ### Viernes 04/11
@@ -77,9 +77,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Refactorize la app android para que este mejor organizada y agregue los layouts faltantes
+ - ¿Qué voy a hacer durante los próximos días? - resolver problemas con el GET de pedidos y retocar layouts 
+ - ¿Algo me impide lograr el objetivo del sprint? - problemas al hacer un GET a los pedidos. No devuelve los items de este
 
 
 ## Retrospectiva
