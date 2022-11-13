@@ -7,9 +7,9 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 
 ## Milestones
 
-- 
-- 
-- 
+- Avanzar con tema de Web Services
+- Avanzar con los reportes
+- Avanzar con 
 
 ## Dailies
 
