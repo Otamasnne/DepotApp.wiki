@@ -21,9 +21,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del Sprint? - nada
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? - 
+ - ¿Qué hice? - Sin avances.
+ - ¿Qué voy a hacer durante los próximos días? - Revisar relaciones
+ - ¿Algo me impide lograr el objetivo del Sprint? - Nada
 
 Santi
  - ¿Qué hice? - 
@@ -38,9 +38,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? -
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Avances sobre relaciones, en particular como impactar la lógica deseada en la base de datos
+ - ¿Qué voy a hacer durante los próximos días? - Intentar completar una relación encabezado-item nueva.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
  - ¿Qué hice? - 
@@ -55,9 +55,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Revisando inconvenientes al intentar cambiar las relaciones
+ - ¿Qué voy a hacer durante los próximos días? - Resolver el inconveniente encontrado, leer mas a fondo documentación del ORM en lo referido a la relación buscada. 
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
  - ¿Qué hice? - 
@@ -72,9 +72,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Solucione el problema y avance con las relaciones nuevas
+ - ¿Qué voy a hacer durante los próximos días? - Implementar los cambios a todas las relaciones
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
  - ¿Qué hice? - 
@@ -84,8 +84,8 @@ Santi
 
 ## Retrospectiva
 
-### Lo bueno:
+### Lo bueno: Se avanzó mucho en cuanto a información conocida sobre los temas abordados (relaciones, REST, reportes)
 
-### Lo que hay que mejorar: 
+### Lo que hay que mejorar: Sin comentarios
 
-### Lo mejorado:
+### Lo mejorado: Mejor coordinación que el Sprint anterior y mas trabajo realizado
