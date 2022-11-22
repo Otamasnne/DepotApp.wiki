@@ -77,9 +77,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? -
 
 Santi
- - ¿Qué hice? - 
+ - ¿Qué hice? - cree los layouts y clases necesarias para la ventana del detalle del pedido en la aplicacion android
  - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Algo me impide lograr el objetivo del sprint? - Problemas al traer unos datos de la api Rest, error en la app android relacionado con un tipo de dato
 
 
 ## Retrospectiva
