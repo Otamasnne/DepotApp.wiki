@@ -15,9 +15,9 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 ### Martes 20/09
 
 Nacho 
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? -
+ - ¿Qué hice? - Conexion con base de datos y jasper exitosa
+ - ¿Qué voy a hacer durante los próximos días? - crear mi primer reporte con la base de datos
+ - ¿Algo me impide lograr el objetivo del Sprint? - nada
 
 Martin
  - ¿Qué hice? - Sin avances
@@ -32,9 +32,9 @@ Santi
 ### Viernes 23/09
 
 Nacho 
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - sin avances
+ - ¿Qué voy a hacer durante los próximos días? - crear el reporte con una tabla de la base de datos
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Sin avances
@@ -49,8 +49,8 @@ Santi
 ### Martes 27/09
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Logre consumir informacion de la tabla de datos con jasper
+ - ¿Qué voy a hacer durante los próximos días? - implementar jasper en nuestro proyecto
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
@@ -66,8 +66,8 @@ Santi
 ### Viernes 30/09
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Cree un reporte para articulos, da errores
+ - ¿Qué voy a hacer durante los próximos días? - resolver dicho errores
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
