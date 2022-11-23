@@ -35,9 +35,9 @@ Santi
 ### Viernes 26/08
 
 Nacho 
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - Mejora de diseño visual en aplicacion movil
+ - ¿Qué voy a hacer durante los próximos días? - consumir webservices con Rest API
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Establecí la implementación inicial de los ajustes positivos y negativos.
@@ -52,9 +52,9 @@ Santi
 ### Martes 30/08
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Mejorar la vista del menubars
+ - ¿Qué voy a hacer durante los próximos días? - Da un error de Layout, tratar de arreglarlo
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Unifiqué los ajustes, modificando también el Issue asociado a esto.
@@ -69,9 +69,9 @@ Santi
 ### Viernes 02/09
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Investigar sobre el error del layout
+ - ¿Qué voy a hacer durante los próximos días? - Implementar una mejora al layout de menubars, resolvera el problema
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Finalicé la implementación de los ajustes. Se agregó toda la lógica necesaria para el manejo de los items presentes en cada ajuste, y se modificaron los métodos asociados al pase de estado para que el cambio de estado desde modificable al siguiente (internamente marcado como COMPLETADO) realicé los ajustes de stock necesarios.
