@@ -17,9 +17,9 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 ### Martes 06/09
 
 Nacho 
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del Sprint? -
+ - ¿Qué hice? - Resolver el problema del layout
+ - ¿Qué voy a hacer durante los próximos días? - Leer acerca de ReportJasper 
+ - ¿Algo me impide lograr el objetivo del Sprint? - nada
 
 Martin
  - ¿Qué hice? - Sin avances.
@@ -34,9 +34,9 @@ Santi
 ### Viernes 09/09
 
 Nacho 
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - Implementar Jasper a nuestro proyecto
+ - ¿Qué voy a hacer durante los próximos días? - crear mi primer reporte
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Se pasaron a Named Query todas las consultas hechas anteriormente con streams.
@@ -51,9 +51,9 @@ Santi
 ### Martes 13/09
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - sin avances
+ - ¿Qué voy a hacer durante los próximos días? - crear mi reporte prueba 
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Se pasaron todos los "encabezados" a un paquete acorde, dejando mejor organizado el código. Numerosos cambios menores tanto de formato de código como funcionales (comportamiento de las acciones).
@@ -68,9 +68,9 @@ Santi
 ### Viernes 16/09
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - cree mi primer reporte prueba
+ - ¿Qué voy a hacer durante los próximos días? - implementar la base de datos con jasper 
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - Cambios mínimos sobre el código en general.
