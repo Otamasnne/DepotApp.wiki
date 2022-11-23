@@ -33,8 +33,8 @@ Santi
 ### Viernes 28/10
 
 Nacho 
- - ¿Qué hice? - Instalar programa JasperReports y empezar a diseñar
- - ¿Qué voy a hacer durante los próximos días? - Editar el diseño del reporte sobre Pedidos
+ - ¿Qué hice? - Editar FIELDS de tabla para poder consumir
+ - ¿Qué voy a hacer durante los próximos días? - Lograr consumir los datos de la tabla correctamente
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
@@ -68,7 +68,7 @@ Santi
 
 Nacho
  - ¿Qué hice? - Guiarme con las tesis anterior sobre como utilizaron Jasper
- - ¿Qué voy a hacer durante los próximos días? - Intentar generar un reporte de Pedido
+ - ¿Qué voy a hacer durante los próximos días? - Intentar generar un reporte nuevo
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
