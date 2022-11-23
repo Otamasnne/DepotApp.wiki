@@ -61,8 +61,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Instalacion de Postman y pruebas con este mismo
+ - ¿Qué voy a hacer durante los próximos días? - comenzar a preparar el login de la app android
  - ¿Algo me impide lograr el objetivo del sprint? -
 
 ### Viernes 16/09
