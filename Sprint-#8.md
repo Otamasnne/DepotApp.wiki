@@ -44,7 +44,7 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
- - ¿Qué hice? - 
+ - ¿Qué hice? - Sin avances
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
