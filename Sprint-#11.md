@@ -9,7 +9,7 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 
 - Avanzar con tema de Web Services
 - Avanzar con los reportes
-- Avanzar con 
+- Realizar últimos retoques generales señalados en Issue #12
 
 ## Dailies
 
@@ -21,9 +21,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del Sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? -
- - ¿Algo me impide lograr el objetivo del Sprint? -
+ - ¿Qué hice? - Sin avances
+ - ¿Qué voy a hacer durante los próximos días? - Finalizar últimos retoques (types, formato, edición de campos, etc.)
+ - ¿Algo me impide lograr el objetivo del Sprint? - Nada
 
 Santi
  - ¿Qué hice? - Se termino la funcionalidad para mostrar los pedidos un Recycler view de la aplicacion movil
@@ -38,9 +38,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - Numerosos retoques generales.
+ - ¿Qué voy a hacer durante los próximos días? - Avanzar con mas retoques, particularmente edición, validaciones, etc.
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
  - ¿Qué hice? - Se termino la ventana home de la aplicacion movil en la cual se recupera los pedidos existentes y se muestra la cantidad de estos en un boton
@@ -55,7 +55,7 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
- - ¿Qué hice? - 
+ - ¿Qué hice? - Numerosos retoqeus generales 
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
@@ -72,9 +72,9 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - Retoques adicionales
+ - ¿Qué voy a hacer durante los próximos días? - Mas revisiones generales, revisar todas las partes de la aplicación Web
+ - ¿Algo me impide lograr el objetivo del sprint? - Nada
 
 Santi
  - ¿Qué hice? - se corrigieron muchos errores al llamar a la api. se completo la funcionalidad del login y del detalle de pedido. Ahora se recuperan los datos correctamente
