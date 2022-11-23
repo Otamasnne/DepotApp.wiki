@@ -26,8 +26,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del Sprint? -
 
 Santi
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Se termino la funcionalidad para mostrar los pedidos un Recycler view de la aplicacion movil
+ - ¿Qué voy a hacer durante los próximos días? - comenzar con la ventana Home
  - ¿Algo me impide lograr el objetivo del Sprint? - 
  
 ### Viernes 11/11
@@ -43,8 +43,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Se termino la ventana home de la aplicacion movil en la cual se recupera los pedidos existentes y se muestra la cantidad de estos en un boton
+ - ¿Qué voy a hacer durante los próximos días? - implementar la navegacion a la ventana de pedidos  mas su funcionalidad
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 ### Martes 15/11
@@ -60,9 +60,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Santi
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - correciones y avances sobre la ventana detalle del pedido 
+ - ¿Qué voy a hacer durante los próximos días? - solucionar problemas al consultar la api
+ - ¿Algo me impide lograr el objetivo del sprint? -Problemas al traer unos datos de la api Rest, error en la app android relacionado con un tipo de dato
 
 ### Viernes 18/11
 
@@ -77,9 +77,9 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? -
 
 Santi
- - ¿Qué hice? - cree los layouts y clases necesarias para la ventana del detalle del pedido en la aplicacion android
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - Problemas al traer unos datos de la api Rest, error en la app android relacionado con un tipo de dato
+ - ¿Qué hice? - se corrigieron muchos errores al llamar a la api. se completo la funcionalidad del login y del detalle de pedido. Ahora se recuperan los datos correctamente
+ - ¿Qué voy a hacer durante los próximos días? - filtrar los articulos recibidos dependiendo el pedido seleccionado
+ - ¿Algo me impide lograr el objetivo del sprint? - 
 
 
 ## Retrospectiva
