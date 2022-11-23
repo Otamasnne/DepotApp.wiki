@@ -16,8 +16,8 @@ Scrums Diarios: Martes 19:00, Viernes 19:00. <br/>
 ### Martes 08/11
 
 Nacho 
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? -
+ - ¿Qué hice? - Creacion de nuevos reportes desde 0, se logro que consuman adecuadamente lo que queria
+ - ¿Qué voy a hacer durante los próximos días? - implementarlo al proyecto nuevamente
  - ¿Algo me impide lograr el objetivo del Sprint? - 
 
 Martin
@@ -33,8 +33,8 @@ Santi
 ### Viernes 11/11
 
 Nacho 
- - ¿Qué hice? -
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - implemente los nuevos reportes, sale un error cuando exporto
+ - ¿Qué voy a hacer durante los próximos días? - resolver dicho error
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
@@ -50,9 +50,9 @@ Santi
 ### Martes 15/11
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? -
+ - ¿Qué hice? - Logre resolver el error
+ - ¿Qué voy a hacer durante los próximos días? - implementar nuevos reportes  
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - 
@@ -67,9 +67,9 @@ Santi
 ### Viernes 18/11
 
 Nacho
- - ¿Qué hice? - 
- - ¿Qué voy a hacer durante los próximos días? - 
- - ¿Algo me impide lograr el objetivo del sprint? - 
+ - ¿Qué hice? - cree reporte para pedidos
+ - ¿Qué voy a hacer durante los próximos días? - implementarlo dentro del proyecto, sin errores
+ - ¿Algo me impide lograr el objetivo del sprint? - nada
 
 Martin
  - ¿Qué hice? - 
