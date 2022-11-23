@@ -79,8 +79,8 @@ Martin
  - ¿Algo me impide lograr el objetivo del sprint? - Nada.
 
 Santi
- - ¿Qué hice? -  
- - ¿Qué voy a hacer durante los próximos días? - 
+ - ¿Qué hice? - Avance en la creacion de layouts para la app de android
+ - ¿Qué voy a hacer durante los próximos días? - seguir investigando como funciona la Api rest
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 
