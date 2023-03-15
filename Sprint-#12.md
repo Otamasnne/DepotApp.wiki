@@ -7,9 +7,7 @@ Scrums Diarios: Martes 19:30, Viernes 19:30. <br/>
 
 ## Milestones
 
-- 
-- 
-- 
+- Cambios finales y retoques a la aplicación web, además de retoques visuales en Android.
 
 ## Dailies
 
@@ -21,7 +19,7 @@ Nacho
  - ¿Algo me impide lograr el objetivo del Sprint? - 
 
 Martin
- - ¿Qué hice? - 
+ - ¿Qué hice? - Retoques generales, validaciones.
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del Sprint? - 
 
@@ -38,7 +36,7 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
+ - ¿Qué hice? - Trabajar sobre las validaciones, validar parámetros de los métodos.
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
@@ -55,7 +53,7 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - Numerosos retoqeus generales 
+ - ¿Qué hice? - Numerosos retoques generales, mas que nada visuales.
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
@@ -72,7 +70,7 @@ Nacho
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
 Martin
- - ¿Qué hice? - 
+ - ¿Qué hice? - Corrección de errores de validación y atributos cruzados.
  - ¿Qué voy a hacer durante los próximos días? - 
  - ¿Algo me impide lograr el objetivo del sprint? - 
 
